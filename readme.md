@@ -1,0 +1,15 @@
+# zoomer
+
+## Depends
+
+- [grim](https://gitlab.freedesktop.org/emersion/grim)
+
+## Building
+
+To build the program, you need to have odin installed on your system:
+
+```sh
+git clone https://github.com/DemonKingSwarn/zoomer
+cd zoomer
+odin build .
+```

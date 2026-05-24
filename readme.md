@@ -1,5 +1,7 @@
 # zoomer
 
+![](./.assets/ss.png)
+
 ## Depends
 
 - [grim](https://gitlab.freedesktop.org/emersion/grim)

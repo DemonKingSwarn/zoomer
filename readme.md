@@ -4,7 +4,7 @@
 
 ## Depends
 
-- [grim](https://gitlab.freedesktop.org/emersion/grim)
+- [grim](https://gitlab.freedesktop.org/emersion/grim) - A screenshot utility for wayland
 
 ## Building
 

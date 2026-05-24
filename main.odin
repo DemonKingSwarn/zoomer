@@ -72,7 +72,7 @@ main :: proc() {
         rl.EndTextureMode()
 
         rl.BeginDrawing()
-            rl.ClearBackground(rl.WHITE)
+            rl.ClearBackground(rl.DARKGRAY)
 
             rl.BeginMode2D(camera)
                 rl.DrawTexture(tex, 0, 0, rl.WHITE)

@@ -15,3 +15,7 @@ git clone https://github.com/DemonKingSwarn/zoomer
 cd zoomer
 odin build .
 ```
+
+## Inspiration
+
+- [boomer](https://github.com/tsoding/boomer)

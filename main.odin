@@ -5,7 +5,6 @@ import "core:os"
 import "core:strings"
 
 import rl "vendor:raylib"
-import rlgl "vendor:raylib/rlgl"
 
 ss_path : string
 
